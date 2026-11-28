@@ -3,7 +3,7 @@ def find_product(products, product_id):
     for product in products:
         product_id = product["id"]
         lookup[product_id] = product
-    
+
     return lookup.get(product_id)
 
 
@@ -17,7 +17,3 @@ if __name__ == "__main__":
     print(find_product(products, 101))
     print(find_product(products, 103))
     print(find_product(products, 999))
-
-
-
-

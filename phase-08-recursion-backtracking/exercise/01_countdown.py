@@ -7,5 +7,6 @@ def countdown(n):
     countdown(n - 1)
     print("Leaving:", n)
 
+
 if __name__ == "__main__":
     countdown(5000**1000000000)

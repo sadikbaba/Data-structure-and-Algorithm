@@ -11,13 +11,13 @@ def backtracking(numbers) -> list:
 
     current.append(numbers[1])
     result.append(current.copy())
-    
+
     current.pop(0)
     result.append(current.copy())
 
     current.pop()
     result.append(current.copy())
-  
+
     return result
 
 
@@ -73,15 +73,24 @@ def generate_permutations(items):
     return results
 
 
-
 if __name__ == "__main__":
-
-    numbers = [1, 2,]
+    numbers = [
+        1,
+        2,
+    ]
     print(backtracking(numbers))
     print("\n")
     print(generate_subsets(["A", "B"]))
     print("\n")
-    print(generate_subsets(["A", "B", "C", ]))
+    print(
+        generate_subsets(
+            [
+                "A",
+                "B",
+                "C",
+            ]
+        )
+    )
     print("\n")
     print(generate_subsets(numbers))
 

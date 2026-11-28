@@ -2,11 +2,11 @@ def group_transactions(transactions):
     result = {}
 
     for txn in transactions:
-        network = txn["network"]  
-        txn_id = txn["id"]         
+        network = txn["network"]
+        txn_id = txn["id"]
 
         if network not in result:
-            result[network] = []  
+            result[network] = []
 
         result[network].append(txn_id)
 

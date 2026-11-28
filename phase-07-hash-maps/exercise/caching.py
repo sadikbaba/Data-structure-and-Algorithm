@@ -2,12 +2,13 @@ def get_product(products, product_id, cache):
     # Your implementation
     if product_id in cache:
         return cache[product_id]
-     
+
     for product in products:
         if product["id"] == product_id:
             cache[product_id] = product
             return product
     return None
+
 
 if __name__ == "__main__":
     products = [

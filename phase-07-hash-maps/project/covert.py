@@ -5,10 +5,9 @@ def attach_usernames(accounts, transactions):
     for txn in transactions:
         for account in accounts:
             if txn["user_id"] == account["user_id"]:
-                result.append({
-                    "transaction_id": txn["id"],
-                    "username": account["username"]
-                })
+                result.append(
+                    {"transaction_id": txn["id"], "username": account["username"]}
+                )
                 break
 
     return result
@@ -26,13 +25,15 @@ def attach_usernames_convert(accounts, transactions):
         user_lookup[user_id] = username
 
     result = []
-    for txn in transactions:                          # O(n)
-        username = user_lookup.get(txn["user_id"])    # O(1) average
+    for txn in transactions:  # O(n)
+        username = user_lookup.get(txn["user_id"])  # O(1) average
         if username is not None:
-            result.append({
-                "transaction_id": txn["id"],
-                "username": username,
-            })
+            result.append(
+                {
+                    "transaction_id": txn["id"],
+                    "username": username,
+                }
+            )
     return result
 
 

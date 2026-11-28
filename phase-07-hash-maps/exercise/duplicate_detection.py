@@ -9,9 +9,9 @@ def find_duplicates(transactions):
                 dup.append(txn)
         else:
             seen.add(txn)
-           
 
-    return  dup
+    return dup
+
 
 if __name__ == "__main__":
     tests = [

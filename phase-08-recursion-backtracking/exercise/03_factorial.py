@@ -1,6 +1,7 @@
 # factorial means multiplying positive integers by all the positive integers less than it.
 #  For example, 5! = 5 * 4 * 3 * 2 * 1 = 120. The factorial of 0 is defined to be 1.
 
+
 def factorial(n):
     # Base case: if n is 0, return 1
     if n == 0:
