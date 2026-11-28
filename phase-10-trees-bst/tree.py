@@ -1,10 +1,12 @@
 from collections import deque
 
+
 def pre_order(node):
     if node is None:
         return []
 
     return [node.value] + pre_order(node.left) + pre_order(node.right)
+
 
 def in_order(node):
     if node is None:
