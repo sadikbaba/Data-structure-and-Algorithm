@@ -94,3 +94,17 @@ if __name__ == "__main__":
     root = build_bst()
     root = bst_delete(root, 99)
     print(in_order(root))
+
+    print("\n un balance tree")
+    root = None
+    for x in [10, 20, 30, 40, 50]:
+        root = bst_insert(root, x)
+    print(in_order(root))
+    print(level_order(root))
+
+    print("\n  balance tree")
+    root = None
+    for x in [30, 20, 40, 10, 50]:
+        root = bst_insert(root, x)
+    print(in_order(root))
+    print(level_order(root))
