@@ -7,7 +7,7 @@ def last_occurrence(numbers, target):
         mid = (left + right) // 2
         if numbers[mid] == target:
             result = mid
-            left = mid + 1          # keep searching right for a later occurrence
+            left = mid + 1  # keep searching right for a later occurrence
         elif numbers[mid] < target:
             left = mid + 1
         else:
@@ -17,13 +17,7 @@ def last_occurrence(numbers, target):
 
 
 if __name__ == "__main__":
-    tests = [
-        [1, 2, 4, 4, 4, 7, 9],
-        [2, 2, 2, 2, 5],
-        [1, 3, 5, 7],
-        [1, 3, 5, 7],
-        []
-    ]
+    tests = [[1, 2, 4, 4, 4, 7, 9], [2, 2, 2, 2, 5], [1, 3, 5, 7], [1, 3, 5, 7], []]
     targets = [4, 2, 5, 4, 4]
     expected = [4, 3, 2, -1, -1]
 

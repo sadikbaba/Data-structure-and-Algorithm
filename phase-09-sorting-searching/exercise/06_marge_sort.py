@@ -4,7 +4,6 @@ def merge_sorted(left, right):
     i = 0
     j = 0
 
-
     while i < len(left) and j < len(right):
         if left[i] <= right[j]:
             result.append(left[i])
@@ -15,16 +14,13 @@ def merge_sorted(left, right):
 
     while i < len(left):
         result.append(left[i])
-        i +=1
+        i += 1
 
     while j < len(right):
         result.append(right[j])
         j += 1
 
     return result
-
-    
-
 
 
 def merge_sort(numbers):
@@ -44,13 +40,11 @@ def merge_sort(numbers):
     left = merge_sort(left)
     right = merge_sort(right)
 
-
     # 5. Merge the sorted halves
     return merge_sorted(left, right)
 
 
 if __name__ == "__main__":
-
     left = [2, 6, 9]
     right = [1, 5, 8]
     print(merge_sorted(left, right))

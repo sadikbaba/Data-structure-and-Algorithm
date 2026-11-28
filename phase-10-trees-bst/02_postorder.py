@@ -1,0 +1,5 @@
+def postorder(node):
+    if node is None:
+            return []
+
+    return postorder(node.left) + postorder(node.right) + [node.value]
